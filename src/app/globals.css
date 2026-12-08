@@ -2,6 +2,7 @@
 
 @theme {
   --color-deep: #1b1464;
+  --color-deep-dark: #110c45;
   --color-coral: #ff6b4a;
   --color-sand: #fff6ec;
   --color-mist: #eef0ff;
@@ -13,10 +14,11 @@ html {
 }
 
 section[id] {
-  scroll-margin-top: 4.5rem;
+  scroll-margin-top: 4.75rem;
 }
 
 body {
   background: var(--color-sand);
   color: #1b1464;
+  -webkit-font-smoothing: antialiased;
 }
